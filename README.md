@@ -4,14 +4,29 @@
 
 ### Data quality profiling, schema-drift detection, and report generation for CSV, Excel, and Parquet files.
 
+[![Live App](https://img.shields.io/badge/Live_App-Streamlit_Cloud-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://dqcheck-studio.streamlit.app/)
 [![CI](https://img.shields.io/github/actions/workflow/status/princebehe/DQCheck-Studio/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/princebehe/DQCheck-Studio/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Polars](https://img.shields.io/badge/Polars-DataFrames-CD792C?style=flat-square)](https://pola.rs/)
 [![Typer](https://img.shields.io/badge/Typer-CLI-009688?style=flat-square)](https://typer.tiangolo.com/)
 [![Pydantic v2](https://img.shields.io/badge/Pydantic-v2-E92063?style=flat-square)](https://docs.pydantic.dev/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://dqcheck-studio.streamlit.app/)
+
+**[Live Web App](https://dqcheck-studio.streamlit.app/) · [GitHub Actions](https://github.com/princebehe/DQCheck-Studio/actions) · [Report an Issue](https://github.com/princebehe/DQCheck-Studio/issues)**
+
+<a href="https://dqcheck-studio.streamlit.app/"><img alt="Launch DQCheck Studio" src="https://img.shields.io/badge/Launch%20DQCheck%20Studio-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" height="40"></a>
+
+<br /><br />
 
 [Plain-English overview](#plain-english-overview) · [Quick start](#quick-start) · [Architecture](#architecture) · [Checks](#checks) · [Project structure](#project-structure) · [FAQ](#faq)
+
+</div>
+
+<div align="center">
+
+<br />
+
+<img src="assets/screencapture-dqcheck-studio-streamlit-app-2026-11-29-01_43_00.png" alt="DQCheck Studio live Streamlit dashboard showing dataset health score, quality alerts, column profile, and missingness chart" width="1100" />
 
 </div>
 
@@ -125,6 +140,8 @@ DQCheck-Studio/
 │   └── ci.yml                  # Runs ruff check and pytest on push/PR
 ├── .streamlit/
 │   └── config.toml             # Light/dark theme configuration
+├── assets/
+│   └── screencapture-dqcheck-studio-streamlit-app-2026-11-29-01_43_00.png
 ├── src/dqcheck/
 │   ├── __init__.py
 │   ├── models.py               # Pydantic schemas for profiles and issues
